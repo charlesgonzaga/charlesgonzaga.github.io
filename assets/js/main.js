@@ -1,88 +1,87 @@
-document.addEventListener('DOMContentLoaded', () => {
-    // Inicialização do GSAP
-    gsap.registerPlugin(ScrollTrigger);
+document.addEventListener("DOMContentLoaded", () => {
+    document.documentElement.classList.add("js");
 
-    // Efeito de Digitação do Terminal
-    const terminalBody = document.querySelector('.terminal-body');
-    const heroContent = document.querySelector('.profile-intro');
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".main-nav");
 
-    const lines = [
-        "> INITIALIZING CHARLES_GONZAGA_SYSTEM.EXE...",
-        "> ACCESSING CORE_ARCHITECT_MODULE...",
-        "> STATUS: AI RESEARCH & DEVELOPMENT READY",
-        "> LOCATION: SANTA CATARINA, BRAZIL",
-        "> WELCOME, USER."
-    ];
+    menuToggle?.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("is-open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
 
-    let currentLine = 0;
-    let currentChar = 0;
-
-    function typeLine() {
-        if (currentLine < lines.length) {
-            if (currentChar < lines[currentLine].length) {
-                terminalBody.innerHTML += lines[currentLine][currentChar];
-                currentChar++;
-                setTimeout(typeLine, 30);
-            } else {
-                terminalBody.innerHTML += "<br>";
-                currentLine++;
-                currentChar = 0;
-                setTimeout(typeLine, 500);
-            }
-        } else {
-            // Revelar o restante da hero section
-            gsap.to(heroContent, {
-                opacity: 1,
-                y: 0,
-                duration: 1,
-                ease: "power2.out"
-            });
-        }
-    }
-
-    setTimeout(typeLine, 1000);
-
-    // Fallback de visibilidade para o conteúdo do herói (7 segundos)
-    setTimeout(() => {
-        if (heroContent.style.opacity === "0" || heroContent.style.opacity === "") {
-            gsap.to(heroContent, { opacity: 1, y: 0, duration: 1 });
-        }
-    }, 7000);
-
-    // Animações de Scroll mais robustas
-    const animateElements = document.querySelectorAll('.section-title, .glass, .timeline-item, .skill-tag, .cert-card');
-
-    animateElements.forEach(el => {
-        gsap.from(el, {
-            scrollTrigger: {
-                trigger: el,
-                start: "top 90%",
-                toggleActions: "play none none none"
-            },
-            y: 30,
-            opacity: 0,
-            duration: 0.6,
-            ease: "power2.out"
+    navigation?.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            navigation.classList.remove("is-open");
+            menuToggle?.setAttribute("aria-expanded", "false");
         });
     });
 
-    // Efeito Hover 3D nos cards (opcional, apenas para desktop)
-    const cards = document.querySelectorAll('.glass');
-    if (window.innerWidth > 1024) {
-        cards.forEach(card => {
-            card.addEventListener('mousemove', (e) => {
-                const rect = card.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-                const rotateX = (y - centerY) / 30;
-                const rotateY = (centerX - x) / 30;
-                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-            });
-            card.addEventListener('mouseleave', () => {
-                card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg)`;
-            });
+    const navigationLinks = Array.from(navigation?.querySelectorAll('a[href^="#"]') ?? []);
+    const navigationSections = navigationLinks
+        .map((link) => ({
+            link,
+            section: document.querySelector(link.getAttribute("href"))
+        }))
+        .filter((item) => item.section);
+
+    function updateActiveNavigation() {
+        const header = document.querySelector(".topbar");
+        const activationOffset = (header?.getBoundingClientRect().height ?? 0) + 24;
+        let activeLink = null;
+
+        navigationSections.forEach(({ link, section }) => {
+            if (section.getBoundingClientRect().top <= activationOffset) {
+                activeLink = link;
+            }
         });
+
+        const isAtPageBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (isAtPageBottom) {
+            activeLink = navigationLinks[navigationLinks.length - 1] ?? null;
+        }
+
+        navigationLinks.forEach((link) => {
+            if (link === activeLink) {
+                link.setAttribute("aria-current", "location");
+            } else {
+                link.removeAttribute("aria-current");
+            }
+        });
+    }
+
+    let navigationFrame = 0;
+    function scheduleNavigationUpdate() {
+        if (navigationFrame) {
+            return;
+        }
+
+        navigationFrame = window.requestAnimationFrame(() => {
+            navigationFrame = 0;
+            updateActiveNavigation();
+        });
+    }
+
+    window.addEventListener("scroll", scheduleNavigationUpdate, { passive: true });
+    window.addEventListener("resize", scheduleNavigationUpdate);
+    updateActiveNavigation();
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries, revealObserver) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12,
+            rootMargin: "0px 0px -40px"
+        });
+
+        revealElements.forEach((element) => observer.observe(element));
+    } else {
+        revealElements.forEach((element) => element.classList.add("is-visible"));
     }
 });

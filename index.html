@@ -1,307 +1,305 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Charles Gonzaga | Arquiteto de Software & AI P&D</title>
+    <meta name="theme-color" content="#0b1120">
+    <title>Charles Gonzaga | Software Engineer &amp; AI P&amp;D</title>
+    <meta name="description" content="Portfólio de Charles Gonzaga, Software Engineer, Arquiteto de Software e especialista em P&D de IA, sistemas multiagentes e LLMOps.">
+    <meta name="keywords" content="Charles Gonzaga, Arquitetura de Software, Inteligência Artificial, Multi-Agent Systems, LLMOps, C#, Python, .NET">
 
-    <!-- Meta Tags SEO -->
-    <meta name="description"
-        content="Charles Gonzaga | Senior Staff Engineer & AI Architect. Especialista em LLMOps, Agentes de IA e arquiteturas escaláveis em .NET e Python.">
-    <meta name="keywords"
-        content="Arquiteto de Software, IA, Inteligência Artificial, P&D, .NET, Python, Charles Gonzaga">
-
-    <!-- Fonts -->
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-
-    <!-- Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Styles -->
     <link rel="stylesheet" href="assets/css/custom.css">
 </head>
-
 <body>
-    <div class="bg-glow"></div>
+    <div class="site-shell">
+        <header class="topbar" id="inicio">
+            <a class="brand" href="#inicio" aria-label="Ir para o início">
+                <span class="brand-mark">CG</span>
+                <span>Charles Gonzaga</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+                <i class="fa-solid fa-bars"></i>
+                <span>Menu</span>
+            </button>
+            <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+                <a href="#sobre">Sobre</a>
+                <a href="#experiencia">Experiência</a>
+                <a href="#competencias">Competências</a>
+                <a href="#certificacoes">Certificações</a>
+                <a class="nav-contact" href="#contato">Contato</a>
+            </nav>
+        </header>
 
-    <main class="container">
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="terminal-window glass">
-                <div class="terminal-header">
-                    <div class="dot red"></div>
-                    <div class="dot yellow"></div>
-                    <div class="dot green"></div>
-                </div>
-                <div class="terminal-body"></div>
-                <span class="cursor"></span>
-            </div>
-
-            <div class="profile-intro text-center">
-                <h1 class="section-title">Charles Gonzaga</h1>
-                <p style="font-size: 1.25rem; margin-bottom: 2.5rem; color: var(--text-secondary); max-width: 800px; margin-left: auto; margin-right: auto;">
-                    Senior Staff Software Engineer | AI P&D | Multi-Agent Systems & LLMOps. 
-                    Arquiteturas escaláveis que servem mais de 35 milhões de usuários.
-                </p>
-                <div style="display: flex; gap: 1rem; justify-content: center;">
-                    <a href="#sobre" class="skill-tag"
-                        style="text-decoration: none; padding: 1rem 2rem; font-weight: 700; background: #007AFF; color: #ffffff !important; border: none; box-shadow: 0 4px 15px rgba(0,122,255,0.4);">Explorar
-                        Perfil</a>
-                    <a href="https://www.linkedin.com/in/charlesgonzaga/" target="_blank" class="skill-tag"
-                        style="text-decoration: none; padding: 1rem 2rem; font-weight: 700; background: #ffffff; color: #000000 !important; border: none;">Conectar
-                        no LinkedIn</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Sobre / Bio -->
-        <section id="sobre">
-            <div class="bio-grid">
-                <div class="profile-card glass">
-                    <div class="profile-img-container">
-                        <img src="assets/images/profile.jpg" alt="Charles Gonzaga" class="profile-img">
-                    </div>
-                    <div class="profile-info">
-                        <h3>Charles Gonzaga</h3>
-                        <span class="designation">Senior Staff Software Engineer | AI P&D | Multi-Agent Systems & LLMOps</span>
-                        <div class="social-links">
-                            <a href="https://www.linkedin.com/in/charlesgonzaga/" target="_blank" class="social-link"
-                                title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="https://github.com/charlesgonzaga" target="_blank" class="social-link"
-                                title="GitHub"><i class="fab fa-github"></i></a>
-                            <a href="mailto:charlesgonzag@gmail.com" class="social-link" title="E-mail"><i
-                                    class="fas fa-envelope"></i></a>
-                        </div>
-                        <div
-                            style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--card-border); text-align: left;">
-                            <p style="font-size: 0.9rem; margin-bottom: 0.8rem;"><i class="fas fa-map-marker-alt"
-                                    style="margin-right: 12px; color: var(--accent-color);"></i> Itajaí, SC, Brasil</p>
-                            <p style="font-size: 0.9rem; margin-bottom: 0.8rem;"><i class="fas fa-phone"
-                                    style="margin-right: 12px; color: var(--accent-color);"></i> +55 47 9 9120 2625</p>
-                            <p style="font-size: 0.9rem;"><i class="fas fa-language"
-                                    style="margin-right: 12px; color: var(--accent-color);"></i> PT (Nativo) | EN
-                                (Técnico)</p>
-                        </div>
-                        <a href="https://www.linkedin.com/in/charlesgonzaga/" target="_blank" class="skill-tag"
-                            style="width: 100%; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; margin-top: 1.5rem; text-decoration: none; text-align: center; background: #007AFF; color: #ffffff !important; font-weight: 700; padding: 1rem;">
-                            <i class="fab fa-linkedin-in" style="margin-right: 8px;"></i> Conectar no LinkedIn
+        <main>
+            <section class="hero" aria-labelledby="hero-title">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow"><span></span> Software Engineer · AI P&amp;D</p>
+                    <h1 id="hero-title">Engenharia de software<br>para soluções <em>inteligentes.</em></h1>
+                    <p class="hero-description">
+                        Mais de 15 anos construindo e evoluindo software, da engenharia de backend
+                        à integração de IA em produção.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#experiencia">
+                            Ver trajetória <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a class="button button-secondary" href="https://www.linkedin.com/in/charlesgonzaga/" target="_blank" rel="noreferrer">
+                            <i class="fab fa-linkedin-in"></i> LinkedIn
                         </a>
                     </div>
+                    <dl class="hero-facts">
+                        <div>
+                            <dt>15+</dt>
+                            <dd>anos em tecnologia</dd>
+                        </div>
+                        <div>
+                            <dt>AI</dt>
+                            <dd>P&amp;D e arquiteturas</dd>
+                        </div>
+                        <div>
+                            <dt>SC</dt>
+                            <dd>Itajaí, Brasil</dd>
+                        </div>
+                    </dl>
                 </div>
 
-                <div class="bio-text">
-                    <h2 class="section-title">SOBRE MIM.</h2>
-                    <p style="font-size: 1.15rem; color: var(--text-secondary); margin-bottom: 2.5rem; line-height: 1.8;">
-                        Arquiteto de Software com trajetória marcada pela construção de ecossistemas de alta disponibilidade. 
-                        Fui peça-chave no desenvolvimento do <strong>Super App Havan</strong>, projetando APIs que servem a uma base de mais de <strong>35 milhões de usuários</strong>. 
-                        Especialista em governança técnica, desenvolvi frameworks proprietários com <strong>70% de adoção corporativa</strong>, unindo o rigor da engenharia à vanguarda da IA Generativa (LLMOps e Multi-Agent Systems).
-                    </p>
-
-                    <h3 id="expertise" style="margin-bottom: 1.5rem; font-size: 1.5rem; font-weight: 700;">EXPERTISE
-                        TÉCNICA</h3>
-                    <div class="skills-container" style="margin-bottom: 2rem;">
-                        <span class="skill-tag">MCP Servers</span>
-                        <span class="skill-tag">LLMs</span>
-                        <span class="skill-tag">Inteligência artificial</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">ASP.NET Core</span>
-                        <span class="skill-tag">C#</span>
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">PHP</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">SQL Server</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">ORACLE</span>
-                        <span class="skill-tag">RabbitMQ</span>
-                        <span class="skill-tag">Redis</span>
-                        <span class="skill-tag">HTML</span>
-                        <span class="skill-tag">CSS</span>
-                        <span class="skill-tag">jQuery</span>
-                        <span class="skill-tag">Ajax</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">Vue.js</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Github</span>
-                        <span class="skill-tag">Bitbucket</span>
+                <div class="hero-visual reveal">
+                    <div class="portrait-frame">
+                        <div class="portrait-grid"></div>
+                        <img src="assets/images/profile.jpg" alt="Retrato de Charles Gonzaga">
+                        <div class="status-card">
+                            <span class="status-dot"></span>
+                            <div>
+                                <small>Atuação atual</small>
+                                <strong>Arquitetura &amp; P&amp;D</strong>
+                            </div>
+                        </div>
                     </div>
                 </div>
+            </section>
+
+            <section class="about section" id="sobre" aria-labelledby="about-title">
+                <div class="section-heading reveal">
+                    <p class="section-index">01 / Perfil</p>
+                    <h2 id="about-title">Engenharia de software com <span>visão de produto.</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-copy reveal">
+                        <p>
+                            Profissional de Tecnologia e Engenharia de Software com mais de 15 anos de experiência
+                            construindo soluções e produtos digitais. Minha trajetória combina desenvolvimento,
+                            liderança técnica e arquitetura de software em diferentes contextos de negócio.
+                        </p>
+                        <p>
+                            Minha atuação atual combina P&amp;D em Inteligência Artificial com <strong>LLMs,
+                            RAG, agentes inteligentes, sistemas multiagentes e MCP</strong>. Gosto de conduzir
+                            problemas complexos da concepção técnica à implementação e evolução em produção.
+                        </p>
+                        <div class="contact-row">
+                            <a href="mailto:charlesgonzag@gmail.com"><i class="fa-regular fa-envelope"></i> charlesgonzag@gmail.com</a>
+                            <a href="tel:+5547991202625"><i class="fa-solid fa-phone"></i> +55 47 99120-2625</a>
+                        </div>
+                    </div>
+                    <div class="focus-card reveal">
+                        <p class="focus-label">Áreas de atuação</p>
+                        <ul>
+                            <li><span>01</span> Engenharia de Software</li>
+                            <li><span>02</span> Inteligência Artificial</li>
+                            <li><span>03</span> Sistemas Multiagentes</li>
+                            <li><span>04</span> Arquitetura de Software</li>
+                            <li><span>05</span> LLMOps e MCP</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="experience section" id="experiencia" aria-labelledby="experience-title">
+                <div class="section-heading reveal">
+                    <p class="section-index">02 / Experiência</p>
+                    <h2 id="experience-title">Trajetória profissional</h2>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">Set. 2025 — Atual</span>
+                            <span class="timeline-company">Havan Labs · Brusque/SC</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Arquiteto de Software | AI P&amp;D</h3>
+                            <ul>
+                                <li>Desenvolvimento do <strong>Semantic-Cache</strong>, framework em Python para otimização de custos e latência de LLMs via RedisVL.</li>
+                                <li>Criação do <strong>LLM-Manager</strong>, SDK proprietário no formato Factory para padronização de múltiplos provedores de IA.</li>
+                                <li>Criação do <strong>FlowGuard</strong>, plataforma integrada à mensageria e Azure para análise de qualidade, arquitetura e segurança em pull requests.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">Fev. 2022 — Set. 2025</span>
+                            <span class="timeline-company">Havan Labs · Brusque/SC</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Arquiteto de Software | Tech Lead</h3>
+                            <ul>
+                                <li>Criação do <strong>Havan.ConnectionStringProvider</strong>, framework de governança de segredos via Azure Key Vault para centenas de microserviços.</li>
+                                <li>Desenvolvimento do <strong>Havan.RedisConnection</strong>, biblioteca NuGet para segregação Read/Write e otimização de performance.</li>
+                                <li>Padronização de logging e rastreabilidade distribuída para o ecossistema .NET da companhia.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">Jan. 2020 — Fev. 2022</span>
+                            <span class="timeline-company">Havan · Brusque/SC</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Programador</h3>
+                            <ul>
+                                <li>Desenvolvimento do novo aplicativo Havan em C# e ASP.NET Core.</li>
+                                <li>Criação de APIs REST e integrações corporativas com PicPay e Itaú.</li>
+                                <li>Atuação em módulos Magento e ERP Havan relacionados a compras e e-commerce.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">Mai. 2018 — Dez. 2019</span>
+                            <span class="timeline-company">UNIFEBE · Brusque/SC</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Desenvolvedor Web</h3>
+                            <ul>
+                                <li>Desenvolvimento full stack em sistema legado de gestão.</li>
+                                <li>Participação no desenvolvimento do novo ERP e evolução do sistema de bancas.</li>
+                                <li>Stack principal: PHP, jQuery, Vue.js, CSS, Oracle e MySQL.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">Mar. 2017 — Mai. 2018</span>
+                            <span class="timeline-company">Gonzaga Sistemas</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Analista Desenvolvedor</h3>
+                            <ul>
+                                <li>Consultoria e desenvolvimento para e-commerce e plataforma de clima organizacional.</li>
+                                <li>Atuação com PHP 7, Slim Framework, Node.js e Vue.js.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <div class="timeline-meta">
+                            <span class="timeline-period">Mar. 2015 — Mar. 2017</span>
+                            <span class="timeline-company">Turris Tecnologia</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Desenvolvedor C# .NET</h3>
+                            <ul>
+                                <li>Desenvolvimento de projetos web com ASP.NET MVC.</li>
+                                <li>Participação em projetos de aplicativos móveis com Angular e Ionic.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="skills section" id="competencias" aria-labelledby="skills-title">
+                <div class="section-heading reveal">
+                    <p class="section-index">03 / Competências</p>
+                    <h2 id="skills-title">Engenharia de Software &amp; Especialidades</h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <div class="skill-card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Engenharia de Software</h3>
+                        <div class="tag-list">
+                            <span>C#</span><span>.NET</span><span>ASP.NET Core</span><span>Python</span><span>Node.js</span><span>TypeScript</span><span>PHP</span>
+                        </div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-card-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Inteligência Artificial</h3>
+                        <div class="tag-list">
+                            <span>LLMs</span><span>MCP Servers</span><span>RAG</span><span>Agentes de IA</span><span>Sistemas Multiagentes</span><span>LLMOps</span>
+                        </div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-card-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>Dados &amp; Integração</h3>
+                        <div class="tag-list">
+                            <span>SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>Oracle</span><span>Redis</span><span>RabbitMQ</span>
+                        </div>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-card-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        <h3>Arquitetura &amp; Plataforma</h3>
+                        <div class="tag-list">
+                            <span>Microsserviços</span><span>Clean Architecture</span><span>DDD</span><span>CQRS</span><span>Azure</span><span>GitHub</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="certifications section" id="certificacoes" aria-labelledby="certifications-title">
+                <div class="section-heading reveal">
+                    <p class="section-index">04 / Formação contínua</p>
+                    <h2 id="certifications-title">Certificações recentes</h2>
+                </div>
+                <div class="cert-grid">
+                    <article class="cert-card reveal"><span class="cert-year">2026</span><h3>Dominando o OpenClaw</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2026</span><h3>Engenheiro de Agentes de IA</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2025</span><h3>Multi-Agent Systems com CrewAI</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2025</span><h3>MCPs na prática com Python</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2025</span><h3>Criando Agentes com Agno</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2025</span><h3>TypeScript</h3><p>Udemy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2025</span><h3>Aplicações de IA com LangChain</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2024</span><h3>Explorando IAs de Geração de Texto</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2024</span><h3>IAs com Hugging Face</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2024</span><h3>Engenharia de Prompts</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2024</span><h3>Introdução à Inteligência Artificial</h3><p>Asimov Academy</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2023</span><h3>Fundamentos do Git e Azure DevOps</h3><p>balta.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2023</span><h3>Visão geral sobre ASP.NET Razor Pages</h3><p>balta.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2022</span><h3>Introdução ao ASP.NET Core Identity</h3><p>balta.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2022</span><h3>Fundamentos de Arquitetura de Software</h3><p>desenvolvedor.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2022</span><h3>Fundamentos de IdentityServer</h3><p>desenvolvedor.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2022</span><h3>Microsserviços: Padrões de Projeto</h3><p>Alura</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2021</span><h3>SOLID com C#</h3><p>Alura</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2021</span><h3>Dominando os Testes de Software</h3><p>desenvolvedor.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2021</span><h3>Iniciando com ASP.NET Core</h3><p>desenvolvedor.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2021</span><h3>Introdução ao DevOps</h3><p>desenvolvedor.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2021</span><h3>Introdução ao Entity Framework Core</h3><p>desenvolvedor.io</p></article>
+                    <article class="cert-card reveal"><span class="cert-year">2021</span><h3>C# Testes de Unidade e TDD com xUnit</h3><p>Alura</p></article>
+                </div>
+            </section>
+        </main>
+
+        <footer id="contato">
+            <div class="footer-main reveal">
+                <p>Vamos construir algo relevante.</p>
+                <a href="mailto:charlesgonzag@gmail.com">charlesgonzag@gmail.com <i class="fa-solid fa-arrow-right"></i></a>
             </div>
-        </section>
-
-        <!-- Seção Experiência -->
-        <section id="experiencia">
-            <h2 class="section-title">TRAJETÓRIA PROFISSIONAL</h2>
-            <div class="timeline">
-                <div class="timeline-item glass" style="padding: 2rem; margin-bottom: 2rem;">
-                    <span class="timeline-date">Set. 2025 — Presente</span>
-                    <h3 class="timeline-title">Arquiteto de Software | AI P&D</h3>
-                    <p style="color: var(--accent-color); font-weight: 600; margin-bottom: 1rem;">Havan Labs • Santa
-                        Catarina, Brasil</p>
-                    <p class="timeline-content">
-                        Liderança em P&D de IA Generativa. Desenvolvi o <strong>Semantic-Cache</strong> (RedisVL) para otimização de custos e o <strong>LLM-Manager</strong>, 
-                        framework factory para padronização de múltiplos provedores de LLM.
-                    </p>
+            <div class="footer-bottom">
+                <span>© 2026 Charles Gonzaga</span>
+                <div>
+                    <a href="https://www.linkedin.com/in/charlesgonzaga/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/charlesgonzaga" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:charlesgonzag@gmail.com" aria-label="E-mail"><i class="fa-regular fa-envelope"></i></a>
                 </div>
-
-                <div class="timeline-item glass" style="padding: 2rem; margin-bottom: 2rem;">
-                    <span class="timeline-date">Fev. 2022 — Set. 2025</span>
-                    <h3 class="timeline-title">Arquiteto de Software | Tech Lead</h3>
-                    <p style="color: var(--accent-color); font-weight: 600; margin-bottom: 1rem;">Havan Labs • Brusque, Brasil</p>
-                    <p class="timeline-content">
-                        Governança técnica e arquitetura de plataforma. Criei o <strong>Havan.ConnectionStringProvider</strong>, que alcançou <strong>70% de adoção</strong> nos 
-                        projetos da companhia, e o <strong>Havan.RedisConnection</strong> para alta performance.
-                    </p>
-                </div>
-
-                <div class="timeline-item glass" style="padding: 2rem; margin-bottom: 2rem;">
-                    <span class="timeline-date">Jan. 2020 — Fev. 2022</span>
-                    <h3 class="timeline-title">Engenheiro de software</h3>
-                    <p style="color: var(--accent-color); font-weight: 600; margin-bottom: 1rem;">Havan Labs • Brusque, Brasil</p>
-                    <p class="timeline-content">
-                        Desenvolvimento core do Super App Havan para <strong>35 milhões de usuários</strong>. Implementação de microserviços escaláveis, mensageria e integrações 
-                        críticas de pagamento (PicPay/Itaú).
-                    </p>
-                </div>
-
-                <div class="timeline-item glass" style="padding: 2rem; margin-bottom: 2rem;">
-                    <span class="timeline-date">Mai. 2018 — Dez. 2019</span>
-                    <h3 class="timeline-title">Desenvolvedor Web Full Stack</h3>
-                    <p style="color: var(--accent-color); font-weight: 600; margin-bottom: 1rem;">UNIFEBE • Brusque, Brasil</p>
-                    <p class="timeline-content">Trabalhei como programador Full Stack no sistema de gestão legado.
-                        Desenvolvi novos sistemas ERP. Tecnologias adotadas: PHP, jQuery, VueJs, Css, Oracle e Mysql.
-                    </p>
-                </div>
-
-                <div class="timeline-item glass" style="padding: 2rem; margin-bottom: 2rem;">
-                    <span class="timeline-date">Mar. 2017 — Mai. 2018</span>
-                    <h3 class="timeline-title">Analista Desenvolvedor</h3>
-                    <p style="color: var(--accent-color); font-weight: 600; margin-bottom: 1rem;">Gonzaga Sistemas</p>
-                    <p class="timeline-content">Consultoria e desenvolvimento para e-commerce (Bravamed) e plataforma de
-                        clima organizacional (Pulses) usando PHP7, Slim Framework, NodeJs e VueJs.</p>
-                </div>
-
-                <div class="timeline-item glass" style="padding: 2rem; margin-bottom: 2rem;">
-                    <span class="timeline-date">Mar. 2015 — Mar. 2017</span>
-                    <h3 class="timeline-title">Desenvolvedor C# .Net</h3>
-                    <p style="color: var(--accent-color); font-weight: 600; margin-bottom: 1rem;">Turris Tecnologia</p>
-                    <p class="timeline-content">Trabalhei como analista programador, implementando vários projetos,
-                        incluindo o portaldomedico.com (Asp.Net MVC) e aplicativos móveis (Angular e Ionic).</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Certificações -->
-        <section id="certificacoes">
-            <h2 class="section-title">CERTIFICAÇÕES RECENTES</h2>
-            <div class="cert-grid">
-                <div class="cert-card glass">
-                    <span class="cert-name">Aplicações IA: Multi-Agent Systems com CrewAI</span>
-                    <span class="cert-meta">Asimov Academy • out 2025</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">MCPs na prática: Python & IA</span>
-                    <span class="cert-meta">Asimov Academy • out 2025</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Criando Agentes com Agno</span>
-                    <span class="cert-meta">Asimov Academy • set 2025</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">TypeScript</span>
-                    <span class="cert-meta">Udemy • jul 2025</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Aplicações de IA com LangChain</span>
-                    <span class="cert-meta">Asimov Academy • jan 2025</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">IAs de Geração de Texto</span>
-                    <span class="cert-meta">Asimov Academy • nov 2024</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">IAs com Hugging Face</span>
-                    <span class="cert-meta">Asimov Academy • nov 2024</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Engenharia de Prompts</span>
-                    <span class="cert-meta">Asimov Academy • out 2024</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Introdução à Inteligência Artificial</span>
-                    <span class="cert-meta">Asimov Academy • out 2024</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Git e Azure DevOps</span>
-                    <span class="cert-meta">balta.io • jun 2023</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">ASP.NET Razor Pages</span>
-                    <span class="cert-meta">balta.io • jun 2023</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">ASP.NET Core Identity</span>
-                    <span class="cert-meta">balta.io • ago 2022</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Fundamentos de Arquitetura</span>
-                    <span class="cert-meta">desenvolvedor.io • mar 2022</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Fundamentos de IdentityServer4</span>
-                    <span class="cert-meta">desenvolvedor.io • mar 2022</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Microsserviços: Padrões De Projeto</span>
-                    <span class="cert-meta">Alura • mar 2022</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">SOLID COM C#</span>
-                    <span class="cert-meta">Alura • nov 2021</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Dominando os Testes de Software</span>
-                    <span class="cert-meta">desenvolvedor.io • jul 2021</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Iniciando com ASP.NET Core</span>
-                    <span class="cert-meta">desenvolvedor.io • jul 2021</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Introdução ao DevOps</span>
-                    <span class="cert-meta">desenvolvedor.io • jul 2021</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">Entity Framework Core</span>
-                    <span class="cert-meta">desenvolvedor.io • jul 2021</span>
-                </div>
-                <div class="cert-card glass">
-                    <span class="cert-name">TDD COM XUNIT</span>
-                    <span class="cert-meta">Alura • jun 2021</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- Rodapé -->
-        <footer class="glass" style="margin-top: 5rem; border-radius: 20px 20px 0 0; border-bottom: none;">
-            <p style="font-weight: 600; color: white;">Charles Gonzaga</p>
-            <p style="font-size: 0.85rem; margin-top: 10px; opacity: 0.7;">
-                Inovação em Arquitetura de Software & Inteligência Artificial
-            </p>
-            <div style="margin-top: 20px; font-size: 1.2rem;">
-                <span id='emoji'>&#9786;</span>
             </div>
         </footer>
-    </main>
+    </div>
 
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="assets/js/main.js"></script>
 </body>
-
 </html>
