@@ -11018,3 +11018,14 @@ section.resume-section .resume-section-content {
     padding-bottom: 5rem;
   }
 }
+
+@media print {
+  #sideNav {
+    display: none !important;
+  }
+
+  body {
+    padding-top: 0 !important;
+    padding-left: 0 !important;
+  }
+}
