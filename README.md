@@ -41,17 +41,22 @@ Acredito que a boa engenharia de software vai além da escolha de tecnologias: e
   - Desenvolvimento de projetos web com ASP.NET MVC.
   - Participação em projetos de aplicativos móveis com Angular e Ionic.
 
+- **Mais experiências anteriores...** *(Jul. 2010 — Mar. 2015)*
+  - Trajetória profissional iniciada em 2010, com atuações anteriores em desenvolvimento de sistemas (NF-e, e-commerce, licitações e ERP portuário) utilizando PHP, CodeIgniter, Zend Framework e ADVPL. Veja o histórico completo no [LinkedIn](https://www.linkedin.com/in/charlesgonzaga).
+
 ### 🛡️ Competências
 
 - **Linguagens, Frameworks & Web**: C#, .NET / ASP.NET Core, Python, Node.js, TypeScript, JavaScript, PHP, Vue.js, jQuery, HTML5, CSS3, Swagger, OpenAPI, APIs REST
-- **IA, LLMs & Sistemas Multiagentes**: AI Agents, Sistemas Multiagentes, LLMs, RAG, LLMOps, Inteligência Artificial Generativa, Model Context Protocol (MCP), LangChain, LangGraph, CrewAI, Agno, OpenAI, Anthropic, Groq, Hugging Face
-- **Cloud, DevOps & Ferramentas**: Microsoft Azure, Azure DevOps, Azure Key Vault, GitHub, GitHub Actions, Git, Bitbucket, Docker, Linux, NuGet, Postman, VS Code
+- **IA, LLMs & Sistemas Multiagentes**: AI Agents, Sistemas Multiagentes, LLMs, RAG, LLMOps, Inteligência Artificial Generativa, Model Context Protocol (MCP), LangChain, LangGraph, LangSmith, CrewAI, Agno, OpenAI, Claude, Groq, Hugging Face
+- **Cloud, DevOps & Ferramentas**: Microsoft Azure, Azure DevOps, Azure Key Vault, GitHub, GitHub Actions, GitLab, Git, Bitbucket, Docker, Linux, NuGet, Postman, VS Code
 - **Banco de Dados & Mensageria**: Microsoft SQL Server, PostgreSQL, MySQL, Oracle, Redis, RabbitMQ
 - **Arquitetura & Engenharia**: Clean Architecture, DDD, CQRS, TDD, SDD, SOLID, Design Patterns, Outbox Pattern, Microsserviços e Sistemas Distribuídos
 
 ### 🏆 Certificações
 
 **2026**
+- Formação Inteligência Artificial na Prática — DIO
+- Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes — DIO
 - Dominando o OpenClaw — Asimov Academy
 - Engenheiro de Agentes de IA — Asimov Academy
 
